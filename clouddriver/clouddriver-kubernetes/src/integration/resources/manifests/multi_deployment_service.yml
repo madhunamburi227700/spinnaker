@@ -19,6 +19,8 @@ spec:
             - tail
             - -f
             - /dev/null
+          securityContext:
+            runAsNonRoot: true
 ---
 apiVersion: v1
 kind: Service
