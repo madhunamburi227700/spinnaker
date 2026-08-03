@@ -16,4 +16,6 @@ spec:
                 - tail
                 - -f
                 - /dev/null
+              securityContext:
+                runAsNonRoot: true
           restartPolicy: Never
